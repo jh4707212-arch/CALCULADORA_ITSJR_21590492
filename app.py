@@ -1,4 +1,4 @@
-# Version 1.0 - Suma
+# Version 1.1 - Resta
 import math
 
 def leer_numero(mensaje):
