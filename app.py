@@ -1,4 +1,4 @@
-# Version 1.2.1 - Fix Division 0
+# Version 1.3 - Multiplicacion
 import math
 
 def leer_numero(mensaje):
